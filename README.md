@@ -18,6 +18,23 @@ This is the source code that runs [**Outline**](https://www.getoutline.com) and 
 
 If you'd like to run your own copy of Outline or contribute to development then this is the place for you.
 
+## 使用截图
+
+### 集合、文档树与编辑器
+
+README 顶部是上游 Outline 提供的文档编辑截图。左侧用集合和文档树组织内容，右侧编辑正文；团队可围绕同一份文档实时编辑、评论和查看修订历史。
+
+首次使用时先创建集合，再新建项目手册或会议记录。内容增多后可通过搜索查找文档，需要对外提供资料时使用共享链接。
+
+### 增强版的登录入口
+
+![Outline 增强版登录页：使用邮箱和密码登录知识库](docs/screenshots/login.png)
+
+上图来自实际部署的 `zhiye` 分支。进入自己的站点后，使用邮箱和密码登录知识库。当前分支还在编辑器中加入 AI 写作、Excalidraw 白板和互动块，可将文字、图示和协作内容放在同一份文档中。
+![](D:\AI\claude-docker\workspace\outline-src\docs\screenshots\1.png)
+
+![2](D:\AI\claude-docker\workspace\outline-src\docs\screenshots\2.png)
+
 # Installation
 
 Please see the [documentation](https://docs.getoutline.com/s/hosting/) for running your own copy of Outline in a production configuration.
